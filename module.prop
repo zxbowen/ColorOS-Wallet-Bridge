@@ -1,0 +1,6 @@
+id=coloros_wallet_bridge
+name=ColorOS Wallet Bridge | 门禁卡助手
+version=0.1.0
+versionCode=100
+author=zxbowen & OpenAI Codex
+description=仅本次启动读取本机启动镜像型号。正常启动后开关自动关闭。再次使用请打开并重启。实验版，请先阅读兼容性说明。

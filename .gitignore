@@ -1,0 +1,13 @@
+*.apk
+*.apks
+*.img
+*.zip
+!ColorOS-Wallet-Bridge.zip
+*.log
+*.key
+*.pem
+*.jks
+.env*
+__pycache__/
+build.sha256
+local/
